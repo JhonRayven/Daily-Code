@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class ArrayProblem5 {
+public class ArrayManipulation {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int num[] = new int[10];
